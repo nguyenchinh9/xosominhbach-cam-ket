@@ -1,0 +1,2 @@
+ngay: 2026-12-05
+sha256: b87de3d448ee0a49f74dfe16a8f4a98defd31be7edb6866812b75ca0349bcebb

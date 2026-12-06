@@ -1,0 +1,2 @@
+ngay: 2026-12-06
+hat-giong: 14caacb623c9c1ffff304704eabbf0e958d466cab9742456ab5af4258d37474d
